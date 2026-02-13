@@ -1,0 +1,115 @@
+transaction_id,timestamp,customer_id,merchant_name,amount,currency,payment_method,status,card_last4,billing_country,processing_fee,is_anonymous_customer,is_financially_valid,is_missing_currency,is_missing_status
+TXN000075,2023-04-09 22:55:56+00:00,CUST_63526,SAMS CLUB,83.87,eur,debit_card,pending,1582,Italy,2.52,False,True,False,False
+TXN000092,,CUST_15773,,-20.23,EUR,bitcoin,reversed,1850,Brazil,0.61,False,True,False,False
+TXN000171,,CUST_71544,BEST BUY,204.52,CAD,unknown,error,,,6.14,False,True,False,False
+TXN000725,,CUST_35045,CVS Pharmacy,90.81,cad,cash_app,unknown,,CN,2.72,False,True,False,False
+TXN000962,2024-06-13 07:07:52+00:00,CUST_73935,BOOKING.COM,-82.94,cad,venmo,refund,,CA,2.49,False,True,False,False
+TXN001080,2023-10-06 02:36:47+00:00,CUST_11504,UNKNOWN MERCHANT,4127.38,GBP,paypal,failed,,U.S.A.,0.00,False,True,False,False
+TXN001245,,CUST_34199,Apple,6.41,usd,wire_transfer,pending,2922,Mexico,0.19,False,True,False,False
+TXN001350,2023-06-13 23:53:45+00:00,CUST_20281,cvs,-99.36,eur,cash_app,refund,,MX,2.98,False,True,False,False
+TXN001351,,CUST_69734,McD,-152.85,EUR,credit_card,reversed,5111,JP,4.59,False,True,False,False
+TXN001440,,CUST_10951,UberEats,8647.48,JPY,apple_pay,canceled,6933,AU,259.42,False,True,False,False
+TXN001597,,CUST_75631,UBER,28.18,AUD,unknown,completed,,GB,0.85,False,True,False,False
+TXN001735,,CUST_34446,Best Buy,-10.81,cad,apple_pay,refund,2216,DE,0.32,False,True,False,False
+TXN001597,2023-03-18 19:04:27+00:00,CUST_94447,UBER EATS,38.05,JPY,bitcoin,cancelled,3749,England,1.14,False,True,False,False
+TXN002138,,CUST_72387,CVS Health,29.22,,debit_card,expired,9807,China,0.88,False,True,True,False
+TXN001351,,CUST_34339,MCDONALD'S,-434.18,,debit_card,refund,8212,,13.03,False,True,True,False
+TXN002461,,CUST_61597,UberEats,40.63,USD,paypal,pending,,CANADA,1.22,False,True,False,False
+TXN002466,,CUST_80394,COSTCO,5133.93,EUR,unknown,canceled,5452,DE,154.02,False,True,False,False
+TXN003576,2023-01-04 15:23:07+00:00,CUST_70695,Adidas,173.11,EUR,bank_transfer,completed,2485,Australia,5.19,False,True,False,False
+TXN003951,,CUST_87866,???,34.02,,debit_card,error,2072,AU,1.02,False,True,True,False
+TXN001080,,CUST_77924,samsclub   ,-350.33,eur,paypal,refund,2088,AUS,10.51,False,True,False,False
+TXN004417,,CUST_51884,walmart,108.57,GBP,ach,failed,4707,,,False,True,False,False
+TXN004472,,CUST_78806,ADIDAS,27.03,eur,bank_transfer,expired,2489,Spain,0.81,False,True,False,False
+TXN001440,2023-04-25 05:26:42+00:00,CUST_93094,Delta Airlines,6013.10,cad,venmo,success,,MX,180.39,False,True,False,False
+TXN002461,,CUST_81282,cvs,96.96,,credit_card,failed,1344,Japan,,False,True,True,False
+TXN004839,,CUST_85854,Adidas,42.59,,apple_pay,expired,6643,,1.28,False,True,True,False
+TXN005401,,CUST_22239,Target Inc.,6.74,cad,paypal,canceled,3772,United States,0.20,False,True,False,False
+TXN002138,,CUST_78185,United,193.10,JPY,cash_app,pending,,Germany,5.79,False,True,False,False
+TXN005477,,CUST_33861,NIKE,,JPY,google_pay,reversed,9528,ES,,False,False,False,False
+TXN005868,,CUST_99553,Nike,125.98,,credit_card,complete,4839,United States,3.78,False,True,True,False
+TXN006137,,CUST_12571,THE HOME DEPOT,4.39,AUD,cash_app,declined,,India,0.13,False,True,False,False
+TXN006315,,CUST_73765,STARBUCKS,28.35,,wire_transfer,pending,8820,Brazil,0.85,False,True,True,False
+TXN004417,,CUST_30045,Marriott,11.06,usd,unknown,canceled,,CHINA,0.33,False,True,False,False
+TXN007955,,CUST_18797,Wal-Mart,59.23,,wire_transfer,unknown,9831,ES,1.78,False,True,True,False
+TXN008168,2024-09-08 12:45:38+00:00,CUST_98306,ADIDAS,510.85,JPY,bitcoin,pending,7022,,15.33,False,True,False,False
+TXN008269,,CUST_42035,BOOKING.COM,536.43,AUD,debit_card,canceled,5618,Japan,16.09,False,True,False,False
+TXN008346,,CUST_35037,HomeDepot,-393.65,,crypto,refund,7986,us,11.81,False,True,True,False
+TXN007955,,CUST_88520,Nike.com,299.20,usd,ach,failure,8398,Australia,8.98,False,True,False,False
+TXN003951,,CUST_11754,starbucks,-62.92,,credit_card,refund,1958,CN,1.89,False,True,True,False
+TXN009191,,CUST_29801,UBER,990.83,USD,credit_card,complete,9859,Canada,29.72,False,True,False,False
+TXN003576,,CUST_33983,Starbucks,169.59,GBP,debit_card,cancelled,7518,,5.09,False,True,False,False
+TXN009986,,CUST_20018,netflix.com,165.78,usd,unknown,declined,,españa,4.97,False,True,False,False
+TXN005868,,CUST_53773,uber,15.12,CAD,unknown,pending,,,0.45,False,True,False,False
+TXN004839,,CUST_18559,netflix.com,3.41,CAD,paypal,error,6926,CN,,False,True,False,False
+TXN001735,,CUST_92150,Target Inc.,149.27,,paypal,failed,5954,IT,0.00,False,True,True,False
+TXN011423,,CUST_77898,uber,-65.46,AUD,crypto,refund,6091,US,1.96,False,True,False,False
+TXN000092,,CUST_23596,NETFLIX,2.91,cad,cash_app,canceled,,UK,0.09,False,True,False,False
+TXN011566,,CUST_87930,doordash,37.36,eur,credit_card,completed,3021,ES,1.12,False,True,False,False
+TXN011862,2024-09-03 02:42:41+00:00,CUST_58072,adidas.com,20.39,usd,unknown,cancelled,,US,0.61,False,True,False,False
+TXN012057,,CUST_52891,United Airlines,7.24,cad,debit_card,processing,1465,Mexico,0.22,False,True,False,False
+TXN012255,,CUST_32203,UBER EATS,110.11,AUD,paypal,unknown,4573,Japan,0.00,False,True,False,True
+TXN006315,,CUST_18103,Costco,-132.51,USD,credit_card,reversed,9613,IT,3.98,False,True,False,False
+TXN013140,2023-11-01 14:31:56+00:00,CUST_42884,TARGET CORP,13.66,JPY,bitcoin,pending,7034,INDIA,0.41,False,True,False,False
+TXN013822,2023-03-28 01:57:00+00:00,CUST_65258,PAYPAL INC,-83.00,CAD,bank_transfer,reversed,3369,FR,2.49,False,True,False,False
+TXN014833,,CUST_79873,APPLE INC,46.16,,google_pay,completed,6796,,1.38,False,True,True,False
+TXN015703,,CUST_43387,Starbucks Coffee,27.12,JPY,apple_pay,unknown,6503,JAPAN,,False,True,False,True
+TXN015924,,CUST_86940,Starbucks,164.69,AUD,apple_pay,completed,,FR,4.94,False,True,False,False
+TXN016078,,CUST_50807,eBay,-206.43,cad,venmo,refund,,U.S.,6.19,False,True,False,False
+TXN000962,,CUST_79286,DoorDash,-224.46,JPY,unknown,refund,,CHINA,6.73,False,True,False,False
+TXN011566,,CUST_37561,BEST BUY,-356.36,cad,credit_card,refund,2508,India,10.69,False,True,False,False
+TXN015703,,CUST_60963,EBAY,5.34,,paypal,canceled,,BR,0.16,False,True,True,False
+TXN001245,,CUST_38034,CVS,791.87,eur,unknown,canceled,1155,MEXICO,23.76,False,True,False,False
+TXN017365,,CUST_67932,target,-269.99,cad,wire_transfer,refund,1430,españa,8.10,False,True,False,False
+TXN005477,,CUST_35492,PAYPAL INC,-491.64,,crypto,refund,2901,Australia,14.75,False,True,True,False
+TXN018048,,CUST_35272,Marriott,43.60,,paypal,cancelled,,China,1.31,False,True,True,False
+TXN006137,2024-12-07 06:38:05+00:00,CUST_99311,Delta Airlines,931.51,usd,debit_card,success,1216,Japan,27.95,False,True,False,False
+TXN018535,,CUST_71609,uber,129.58,USD,wire_transfer,failed,4038,England,3.89,False,True,False,False
+TXN011423,,CUST_65011,Amazon,100.70,,bitcoin,complete,4434,FRANCE,3.02,False,True,True,False
+TXN019982,,CUST_42876,Amazon.com,1.50,USD,debit_card,cancelled,5096,IT,0.04,False,True,False,False
+TXN019982,,CUST_69269,CVS Health   ,532.30,usd,credit_card,error,6645,UK,15.97,False,True,False,False
+TXN021334,,CUST_63945,Delta,8458.98,eur,debit_card,expired,8784,BRASIL,253.77,False,True,False,False
+TXN008269,,CUST_30974,Whole Foods Market,136.22,USD,unknown,pending,,England,4.09,False,True,False,False
+TXN021960,2023-09-04 08:40:30+00:00,CUST_52796,   adidas.com,5.42,USD,unknown,completed,,FRANCE,0.16,False,True,False,False
+TXN022156,2024-10-04 11:26:45+00:00,CUST_69731,Wal-Mart,40.44,usd,unknown,complete,,England,1.21,False,True,False,False
+TXN013822,,CUST_45205,THE HOME DEPOT,43.82,cad,apple_pay,declined,,United Kingdom,0.00,False,True,False,False
+TXN005401,,CUST_39639,Starbucks Coffee   ,-274.97,usd,google_pay,reversed,9186,Brazil,8.25,False,True,False,False
+TXN024409,,CUST_11502,CVS,144.61,,venmo,failed,,??,4.34,False,True,True,False
+TXN025509,,CUST_87810,walgreens,38.81,EUR,unknown,cancelled,,italia,0.00,False,True,False,False
+TXN021334,,CUST_67504,instacart,113.64,CAD,wire_transfer,unknown,7291,FR,,False,True,False,True
+TXN004472,,CUST_38268,Spotify,97.79,JPY,bitcoin,failure,9960,India,2.93,False,True,False,False
+TXN024409,,CUST_85062,NIKE,22.53,EUR,bitcoin,completed,3517,England,0.68,False,True,False,False
+TXN030160,2023-05-03 07:02:40+00:00,CUST_85673,Whole Foods Market,,EUR,apple_pay,failed,,CHINA,,False,False,False,False
+TXN021960,,CUST_88284,McDonald's,41.59,cad,paypal,processing,,France,1.25,False,True,False,False
+TXN002466,,CUST_54921,Amazon Inc.,4201.83,EUR,credit_card,pending,8920,can,126.05,False,True,False,False
+TXN033857,,CUST_39033,EBAY,24.68,GBP,cash_app,success,,U.S.,0.74,False,True,False,False
+TXN009191,,,McDonald's,-154.13,EUR,unknown,reversed,,españa,4.62,True,True,False,False
+TXN034174,,CUST_14665,ADIDAS,54.82,USD,unknown,pending,,GB,1.64,False,True,False,False
+TXN034266,2023-09-16 20:35:43+00:00,CUST_99012,DELTA AIR LINES   ,189.49,USD,ach,pending,9091,,5.68,False,True,False,False
+TXN034279,,CUST_13178,AIRBNB,27.76,JPY,unknown,declined,,,,False,True,False,False
+TXN015924,,CUST_36031,Costco,45.75,usd,paypal,declined,3024,INDIA,0.00,False,True,False,False
+TXN025509,2024-08-14 19:04:03+00:00,,SPOTIFY,113.78,cad,wire_transfer,completed,4249,Spain,3.41,True,True,False,False
+TXN037268,,CUST_54244,BestBuy,150.67,AUD,venmo,processing,,IT,4.52,False,True,False,False
+TXN018048,,CUST_22373,adidas.com,75.93,GBP,bank_transfer,timeout,,United States,2.28,False,True,False,False
+TXN000075,2024-02-22 15:15:33+00:00,CUST_59983,HomeDepot,35.01,JPY,credit_card,declined,9003,deutschland,1.05,False,True,False,False
+TXN030160,,CUST_63301,Airbnb,118.19,JPY,apple_pay,failed,8848,Spain,,False,True,False,False
+TXN013140,,CUST_48518,Walmart,2.48,,credit_card,canceled,8911,AUS,0.07,False,True,True,False
+TXN022156,,,cvs,472.35,,paypal,declined,,UK,14.17,True,True,True,False
+TXN000725,,,Uber Technologies,149.51,JPY,credit_card,unknown,4505,,,True,True,False,True
+TXN008168,,CUST_87863,???,34.18,usd,apple_pay,expired,9633,deutschland,1.03,False,True,False,False
+TXN034266,,CUST_90284,N/A   ,-209.56,CAD,unknown,refund,,deutschland,6.29,False,True,False,False
+TXN009986,2023-06-24 11:37:00+00:00,CUST_51344,Airbnb,4.49,GBP,wire_transfer,unknown,,IN,0.00,False,True,False,True
+TXN018535,,CUST_97584,Starbucks,35.28,USD,unknown,declined,,US,,False,True,False,False
+TXN016078,2023-04-30 19:58:37+00:00,CUST_18167,WALMART.COM,45.50,,credit_card,completed,9029,CA,1.36,False,True,True,False
+TXN037268,,CUST_14796,CVS Health,741.91,,paypal,success,,U.S.,22.26,False,True,True,False
+TXN034279,,CUST_61489,APPLE INC,28.02,JPY,crypto,pending,4176,Australia,0.84,False,True,False,False
+TXN011862,,CUST_23831,Starbucks,26.82,eur,debit_card,timeout,6675,us,0.80,False,True,False,False
+TXN012255,,CUST_44115,Nike,451.64,USD,paypal,success,,,13.55,False,True,False,False
+TXN017365,,CUST_99641,Whole Foods,159.38,cad,paypal,pending,,Brazil,4.78,False,True,False,False
+TXN012057,,CUST_36165,uber,5.56,cad,ach,declined,,CA,0.00,False,True,False,False
+TXN001350,,CUST_96687,airbnb.com,,AUD,unknown,failed,,us,,False,False,False,False
+TXN000171,,CUST_94048,BEST BUY,752.46,,crypto,pending,3124,AU,22.57,False,True,True,False
+TXN014833,,CUST_67703,adidas.com,6.30,AUD,google_pay,processing,6794,Italy,0.19,False,True,False,False
+TXN033857,,CUST_66664,DoorDash,-368.21,usd,paypal,refund,,IN,11.05,False,True,False,False
+TXN034174,,CUST_10087,Costco,,USD,unknown,expired,3720,BR,,False,False,False,False
+TXN008346,,CUST_16461,UNKNOWN MERCHANT,199.20,eur,debit_card,expired,7909,Japan,5.98,False,True,False,False
