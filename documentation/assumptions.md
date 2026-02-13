@@ -1,0 +1,3 @@
+- Monetary fields are assumed to be expressed in the transaction currency.
+- Missing processing_fee may indicate fee-free transactions but is not defaulted to zero.
+- Currency is not inferred when missing.
