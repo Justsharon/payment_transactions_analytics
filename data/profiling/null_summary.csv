@@ -1,0 +1,15 @@
+,null_count,null_pct
+transaction_id,0,0.0
+timestamp,0,0.0
+customer_id,727,0.01454
+merchant_name,1305,0.0261
+amount,1516,0.03032
+currency,9032,0.18064
+payment_method,4694,0.09388
+status,3184,0.06368
+card_last4,18312,0.36624
+billing_country,3139,0.06278
+processing_fee,9605,0.1921
+ip_address,0,0.0
+email,2508,0.05016
+phone,5671,0.11342
