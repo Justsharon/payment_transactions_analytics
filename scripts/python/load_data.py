@@ -1,161 +1,150 @@
 import os
+from pathlib import Path
+
 from dotenv import load_dotenv
-
-load_dotenv()
-
 import pandas as pd
 from sqlalchemy import create_engine, text
 
-# Database configuration
-db_user = os.getenv('DB_USER')
-db_password = os.getenv('DB_PASSWORD')
-db_host = os.getenv('DB_HOST')
-db_name = 'payment_transactions'
-table_name = 'transactions'
-parquet_file_path = 'data/analytics/transactions_fact.parquet'
+load_dotenv()
 
-# Create database engine
-engine = create_engine(f"mysql+mysqlconnector://{db_user}:{db_password}@{db_host}/{db_name}")
+# ─────────────────────────────────────────────
+# Configuration
+# ─────────────────────────────────────────────
 
-# Load data
-df = pd.read_parquet(parquet_file_path)
-print(f"Loaded {len(df)} records from {parquet_file_path}")
+DB_USER     = os.getenv("DB_USER")
+DB_PASSWORD = os.getenv("DB_PASSWORD")
+DB_HOST     = os.getenv("DB_HOST")
+DB_NAME     = "payment_transactions"
+TABLE_NAME  = "transactions"
 
-# ============================================
-# CHECK FOR DUPLICATES IN SOURCE DATA
-# ============================================
-duplicates = df[df.duplicated(subset=['transaction_id'], keep=False)]
-if len(duplicates) > 0:
-    print(f"\n⚠ WARNING: Found {len(duplicates)} duplicate transaction IDs in source data!")
-    print("\nDuplicate transaction IDs:")
-    print(duplicates['transaction_id'].value_counts().head(10))
-    
-    # Show details of one duplicate example
-    print("\nExample duplicate records:")
-    example_id = duplicates['transaction_id'].value_counts().index[0]
-    print(df[df['transaction_id'] == example_id])
-    
-    # Remove duplicates - keep the first occurrence
-    print(f"\nRemoving duplicates... keeping first occurrence of each transaction_id")
-    df = df.drop_duplicates(subset=['transaction_id'], keep='first')
-    print(f"After removing duplicates: {len(df)} records remain")
-else:
-    print("No duplicate transaction IDs found in source data")
+STAGING_PARQUET  = Path("data/analytics/transactions_fact.parquet")
+DUPLICATE_REPORT = Path("data/analytics/duplicate_transactions.csv")
 
-# ============================================
-# DATA QUALITY HANDLING
-# ============================================
+# ─────────────────────────────────────────────
+# Note on country/currency normalisation
+# ─────────────────────────────────────────────
+# BUG FIX: The original load_data.py applied country and currency
+# normalisation HERE, after the Parquet was already written.
+# This meant the BI CSV (which is generated from the same Parquet
+# via run_export.py) never received those fixes — dirty country names
+# and mixed-case currencies passed through to Power BI.
+#
+# All normalisation is now applied in data_transformation.py and written
+# into the Parquet. This file reads the already-clean Parquet and loads
+# it as-is, with no re-transformation needed.
+# ─────────────────────────────────────────────
 
-# 1. Handle missing timestamps
-if 'is_missing_timestamp' not in df.columns:
-    df['is_missing_timestamp'] = df['timestamp'].isna().astype(int)
 
-print(f"\nRecords with missing timestamp: {df['is_missing_timestamp'].sum()}")
-df['timestamp'] = df['timestamp'].fillna(pd.Timestamp('1900-01-01 00:00:00'))
+def get_engine():
+    if not all([DB_USER, DB_PASSWORD, DB_HOST]):
+        raise EnvironmentError(
+            "Missing database credentials. "
+            "Ensure DB_USER, DB_PASSWORD, and DB_HOST are set in your .env file."
+        )
+    return create_engine(
+        f"mysql+mysqlconnector://{DB_USER}:{DB_PASSWORD}@{DB_HOST}/{DB_NAME}"
+    )
 
-# 2. Standardize country codes
-country_mapping = {
-    'can': 'CA', 'CAN': 'CA', 'Canada': 'CA',
-    'usa': 'US', 'USA': 'US', 'United States': 'US', 'US': 'US',
-    'uk': 'GB', 'UK': 'GB', 'United Kingdom': 'GB', 
-    'England': 'GB', 'Scotland': 'GB', 'Wales': 'GB', 'GB': 'GB',
-    'China': 'CN', 'CHINA': 'CN', 'CN': 'CN',
-    'australia': 'AU', 'Australia': 'AU', 'aus': 'AU', 'AU': 'AU',
-    'MEXICO': 'MX', 'Mexico': 'MX', 'MX': 'MX',
-    'eur': 'XX', 'EUR': 'XX',
-}
 
-# Flag invalid country codes BEFORE cleaning
-if 'is_invalid_country' not in df.columns:
-    df['is_invalid_country'] = (
-        (df['billing_country'].isna()) | 
-        (df['billing_country'].str.strip().str.len() != 2) |
-        (~df['billing_country'].str.strip().str.upper().isin([
-            'AU', 'CA', 'CN', 'GB', 'US', 'MX', 'DE', 'FR', 'IT', 
-            'ES', 'JP', 'BR', 'IN', 'NZ', 'SG', 'KR'
-        ]))
-    ).astype(int)
+def load_staging(path: Path) -> pd.DataFrame:
+    if not path.exists():
+        raise FileNotFoundError(
+            f"Staging Parquet not found: {path}\n"
+            "Run data_transformation.py first."
+        )
+    df = pd.read_parquet(path)
+    print(f"Staging loaded: {len(df):,} rows")
+    return df
 
-print(f"Records with invalid country codes: {df['is_invalid_country'].sum()}")
 
-# Clean country codes
-df['billing_country'] = df['billing_country'].fillna('XX')
-df['billing_country'] = df['billing_country'].str.strip()
-df['billing_country'] = df['billing_country'].replace(country_mapping)
-df['billing_country'] = df['billing_country'].str.upper()
-df['billing_country'] = df['billing_country'].str[:2]
-df.loc[df['billing_country'].str.len() != 2, 'billing_country'] = 'XX'
+def verify_no_duplicates(df: pd.DataFrame) -> pd.DataFrame:
+    """
+    Final duplicate check before database insert.
+    The Parquet should already be deduplicated by data_transformation.py,
+    but this guards against any re-processing that may have introduced dupes.
+    """
+    dupes = df[df.duplicated(subset=["transaction_id"], keep=False)]
 
-# 3. Clean currency codes
-if df['currency'].notna().any():
-    df['currency'] = df['currency'].str.strip().str.upper()
-    df.loc[(df['currency'].notna()) & (df['currency'].str.len() != 3), 'currency'] = None
+    if dupes.empty:
+        print("No duplicate transaction_ids in staging data.")
+        return df
 
-# 4. Clean merchant names
-if df['merchant_name'].notna().any():
-    df['merchant_name'] = df['merchant_name'].str.strip()
+    print(f"  WARNING: {len(dupes):,} duplicate rows detected before DB load.")
+    dupes.to_csv(DUPLICATE_REPORT, index=False)
+    print(f"   Report written → {DUPLICATE_REPORT}")
 
-# 5. Clean status values
-if df['status'].notna().any():
-    df['status'] = df['status'].str.strip().str.lower()
-    status_mapping = {
-        'complete': 'completed',
-        'Complete': 'completed',
-        'COMPLETE': 'completed',
-    }
-    df['status'] = df['status'].replace(status_mapping)
+    df = df.sort_values("timestamp", na_position="first")
+    df = df.drop_duplicates(subset=["transaction_id"], keep="last")
+    print(f"   After deduplication: {len(df):,} rows will be inserted.")
+    return df
 
-# 6. Clean email addresses
-if df['email'].notna().any():
-    df['email'] = df['email'].str.strip().str.lower()
 
-# ============================================
-# DATA VALIDATION SUMMARY
-# ============================================
-print("\n=== Data Quality Summary ===")
-print(f"Total records to insert: {len(df)}")
-print(f"Missing timestamps: {df['is_missing_timestamp'].sum()} ({df['is_missing_timestamp'].sum()/len(df)*100:.1f}%)")
-print(f"Invalid country codes: {df['is_invalid_country'].sum()} ({df['is_invalid_country'].sum()/len(df)*100:.1f}%)")
-print(f"Missing amounts: {df['is_missing_amount'].sum()} ({df['is_missing_amount'].sum()/len(df)*100:.1f}%)")
-print(f"Missing currency: {df['is_missing_currency'].sum()} ({df['is_missing_currency'].sum()/len(df)*100:.1f}%)")
-print(f"Missing status: {df['is_missing_status'].sum()} ({df['is_missing_status'].sum()/len(df)*100:.1f}%)")
-print(f"Anonymous customers: {df['is_anonymous_customer'].sum()} ({df['is_anonymous_customer'].sum()/len(df)*100:.1f}%)")
-print(f"Financially valid: {df['is_financially_valid'].sum()} ({df['is_financially_valid'].sum()/len(df)*100:.1f}%)")
+def print_quality_summary(df: pd.DataFrame) -> None:
+    n = len(df)
+    flag_cols = [c for c in df.columns if c.startswith("is_")]
+    print("\n── Pre-load Data Quality Summary ────────────")
+    print(f"  Total records:          {n:>8,}")
+    for col in flag_cols:
+        if col in df.columns:
+            count = int(df[col].sum())
+            print(f"  {col:<32} {count:>6,}  ({count/n*100:5.1f}%)")
+    print("─────────────────────────────────────────────")
 
-# ============================================
-# LOAD TO DATABASE
-# ============================================
-print("\nInserting data...")
-try:
-    df.to_sql(table_name, con=engine, if_exists='append', index=False, chunksize=5000)
-    print(f"\n✓ SUCCESS: Data loaded into {db_name}.{table_name}")
-    print(f"✓ {len(df)} records inserted")
-    
-    # Verify final count
-    with engine.connect() as conn:
-        result = conn.execute(text(f"SELECT COUNT(*) FROM {table_name}"))
-        total_count = result.scalar()
-        print(f"✓ Total records in database: {total_count}")
-        
-    # Show sample data quality metrics
-    with engine.connect() as conn:
-        print("\n=== Database Data Quality Metrics ===")
-        
-        # Missing timestamps
-        result = conn.execute(text(f"SELECT COUNT(*) FROM {table_name} WHERE is_missing_timestamp = 1"))
-        print(f"Records with missing timestamps: {result.scalar()}")
-        
-        # Invalid countries
-        result = conn.execute(text(f"SELECT COUNT(*) FROM {table_name} WHERE is_invalid_country = 1"))
-        print(f"Records with invalid countries: {result.scalar()}")
-        
-        # Financially valid
-        result = conn.execute(text(f"SELECT COUNT(*) FROM {table_name} WHERE is_financially_valid = 1"))
-        print(f"Financially valid records: {result.scalar()}")
-        
-except Exception as e:
-    print(f"\n✗ ERROR: Failed to load data")
-    print(f"Error details: {str(e)}")
-    raise
 
-print("\n Data load completed successfully!")
+def load_to_mysql(df: pd.DataFrame, engine) -> None:
+    print(f"\nInserting {len(df):,} records into {DB_NAME}.{TABLE_NAME}...")
+    try:
+        df.to_sql(
+            TABLE_NAME,
+            con=engine,
+            if_exists="append",
+            index=False,
+            chunksize=5000,
+        )
+        print(f"  INSERT complete.")
+
+        with engine.connect() as conn:
+            total = conn.execute(text(f"SELECT COUNT(*) FROM {TABLE_NAME}")).scalar()
+            print(f"  Total rows now in {TABLE_NAME}: {total:,}")
+
+        # Quick quality spot-check in the database
+        with engine.connect() as conn:
+            print("\n── Database Quality Check ───────────────────")
+            checks = {
+                "Missing timestamps":  f"SELECT COUNT(*) FROM {TABLE_NAME} WHERE is_missing_timestamp = 1",
+                "Invalid countries":   f"SELECT COUNT(*) FROM {TABLE_NAME} WHERE is_invalid_country = 1",
+                "Financially valid":   f"SELECT COUNT(*) FROM {TABLE_NAME} WHERE is_financially_valid = 1",
+                "Anonymous customers": f"SELECT COUNT(*) FROM {TABLE_NAME} WHERE is_anonymous_customer = 1",
+            }
+            for label, query in checks.items():
+                result = conn.execute(text(query)).scalar()
+                print(f"  {label:<25} {result:>8,}")
+            print("─────────────────────────────────────────────")
+
+    except Exception as e:
+        print(f"\n  ERROR: Database load failed.\n   {e}")
+        raise
+
+
+def main() -> None:
+    print("── Payment Transactions DB Load ─────────────")
+
+    engine = get_engine()
+
+    print("\n[1/4] Loading staging Parquet...")
+    df = load_staging(STAGING_PARQUET)
+
+    print("\n[2/4] Verifying no duplicates...")
+    df = verify_no_duplicates(df)
+
+    print("\n[3/4] Data quality summary...")
+    print_quality_summary(df)
+
+    print("\n[4/4] Loading to MySQL...")
+    load_to_mysql(df, engine)
+
+    print("\n  Load complete.")
+
+
+if __name__ == "__main__":
+    main()

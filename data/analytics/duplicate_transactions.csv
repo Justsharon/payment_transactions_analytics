@@ -1,115 +1,115 @@
-transaction_id,timestamp,customer_id,merchant_name,amount,currency,payment_method,status,card_last4,billing_country,processing_fee,is_anonymous_customer,is_financially_valid,is_missing_currency,is_missing_status
-TXN000075,2023-04-09 22:55:56+00:00,CUST_63526,SAMS CLUB,83.87,eur,debit_card,pending,1582,Italy,2.52,False,True,False,False
-TXN000092,,CUST_15773,,-20.23,EUR,bitcoin,reversed,1850,Brazil,0.61,False,True,False,False
-TXN000171,,CUST_71544,BEST BUY,204.52,CAD,unknown,error,,,6.14,False,True,False,False
-TXN000725,,CUST_35045,CVS Pharmacy,90.81,cad,cash_app,unknown,,CN,2.72,False,True,False,False
-TXN000962,2024-06-13 07:07:52+00:00,CUST_73935,BOOKING.COM,-82.94,cad,venmo,refund,,CA,2.49,False,True,False,False
-TXN001080,2023-10-06 02:36:47+00:00,CUST_11504,UNKNOWN MERCHANT,4127.38,GBP,paypal,failed,,U.S.A.,0.00,False,True,False,False
-TXN001245,,CUST_34199,Apple,6.41,usd,wire_transfer,pending,2922,Mexico,0.19,False,True,False,False
-TXN001350,2023-06-13 23:53:45+00:00,CUST_20281,cvs,-99.36,eur,cash_app,refund,,MX,2.98,False,True,False,False
-TXN001351,,CUST_69734,McD,-152.85,EUR,credit_card,reversed,5111,JP,4.59,False,True,False,False
-TXN001440,,CUST_10951,UberEats,8647.48,JPY,apple_pay,canceled,6933,AU,259.42,False,True,False,False
-TXN001597,,CUST_75631,UBER,28.18,AUD,unknown,completed,,GB,0.85,False,True,False,False
-TXN001735,,CUST_34446,Best Buy,-10.81,cad,apple_pay,refund,2216,DE,0.32,False,True,False,False
-TXN001597,2023-03-18 19:04:27+00:00,CUST_94447,UBER EATS,38.05,JPY,bitcoin,cancelled,3749,England,1.14,False,True,False,False
-TXN002138,,CUST_72387,CVS Health,29.22,,debit_card,expired,9807,China,0.88,False,True,True,False
-TXN001351,,CUST_34339,MCDONALD'S,-434.18,,debit_card,refund,8212,,13.03,False,True,True,False
-TXN002461,,CUST_61597,UberEats,40.63,USD,paypal,pending,,CANADA,1.22,False,True,False,False
-TXN002466,,CUST_80394,COSTCO,5133.93,EUR,unknown,canceled,5452,DE,154.02,False,True,False,False
-TXN003576,2023-01-04 15:23:07+00:00,CUST_70695,Adidas,173.11,EUR,bank_transfer,completed,2485,Australia,5.19,False,True,False,False
-TXN003951,,CUST_87866,???,34.02,,debit_card,error,2072,AU,1.02,False,True,True,False
-TXN001080,,CUST_77924,samsclub   ,-350.33,eur,paypal,refund,2088,AUS,10.51,False,True,False,False
-TXN004417,,CUST_51884,walmart,108.57,GBP,ach,failed,4707,,,False,True,False,False
-TXN004472,,CUST_78806,ADIDAS,27.03,eur,bank_transfer,expired,2489,Spain,0.81,False,True,False,False
-TXN001440,2023-04-25 05:26:42+00:00,CUST_93094,Delta Airlines,6013.10,cad,venmo,success,,MX,180.39,False,True,False,False
-TXN002461,,CUST_81282,cvs,96.96,,credit_card,failed,1344,Japan,,False,True,True,False
-TXN004839,,CUST_85854,Adidas,42.59,,apple_pay,expired,6643,,1.28,False,True,True,False
-TXN005401,,CUST_22239,Target Inc.,6.74,cad,paypal,canceled,3772,United States,0.20,False,True,False,False
-TXN002138,,CUST_78185,United,193.10,JPY,cash_app,pending,,Germany,5.79,False,True,False,False
-TXN005477,,CUST_33861,NIKE,,JPY,google_pay,reversed,9528,ES,,False,False,False,False
-TXN005868,,CUST_99553,Nike,125.98,,credit_card,complete,4839,United States,3.78,False,True,True,False
-TXN006137,,CUST_12571,THE HOME DEPOT,4.39,AUD,cash_app,declined,,India,0.13,False,True,False,False
-TXN006315,,CUST_73765,STARBUCKS,28.35,,wire_transfer,pending,8820,Brazil,0.85,False,True,True,False
-TXN004417,,CUST_30045,Marriott,11.06,usd,unknown,canceled,,CHINA,0.33,False,True,False,False
-TXN007955,,CUST_18797,Wal-Mart,59.23,,wire_transfer,unknown,9831,ES,1.78,False,True,True,False
-TXN008168,2024-09-08 12:45:38+00:00,CUST_98306,ADIDAS,510.85,JPY,bitcoin,pending,7022,,15.33,False,True,False,False
-TXN008269,,CUST_42035,BOOKING.COM,536.43,AUD,debit_card,canceled,5618,Japan,16.09,False,True,False,False
-TXN008346,,CUST_35037,HomeDepot,-393.65,,crypto,refund,7986,us,11.81,False,True,True,False
-TXN007955,,CUST_88520,Nike.com,299.20,usd,ach,failure,8398,Australia,8.98,False,True,False,False
-TXN003951,,CUST_11754,starbucks,-62.92,,credit_card,refund,1958,CN,1.89,False,True,True,False
-TXN009191,,CUST_29801,UBER,990.83,USD,credit_card,complete,9859,Canada,29.72,False,True,False,False
-TXN003576,,CUST_33983,Starbucks,169.59,GBP,debit_card,cancelled,7518,,5.09,False,True,False,False
-TXN009986,,CUST_20018,netflix.com,165.78,usd,unknown,declined,,españa,4.97,False,True,False,False
-TXN005868,,CUST_53773,uber,15.12,CAD,unknown,pending,,,0.45,False,True,False,False
-TXN004839,,CUST_18559,netflix.com,3.41,CAD,paypal,error,6926,CN,,False,True,False,False
-TXN001735,,CUST_92150,Target Inc.,149.27,,paypal,failed,5954,IT,0.00,False,True,True,False
-TXN011423,,CUST_77898,uber,-65.46,AUD,crypto,refund,6091,US,1.96,False,True,False,False
-TXN000092,,CUST_23596,NETFLIX,2.91,cad,cash_app,canceled,,UK,0.09,False,True,False,False
-TXN011566,,CUST_87930,doordash,37.36,eur,credit_card,completed,3021,ES,1.12,False,True,False,False
-TXN011862,2024-09-03 02:42:41+00:00,CUST_58072,adidas.com,20.39,usd,unknown,cancelled,,US,0.61,False,True,False,False
-TXN012057,,CUST_52891,United Airlines,7.24,cad,debit_card,processing,1465,Mexico,0.22,False,True,False,False
-TXN012255,,CUST_32203,UBER EATS,110.11,AUD,paypal,unknown,4573,Japan,0.00,False,True,False,True
-TXN006315,,CUST_18103,Costco,-132.51,USD,credit_card,reversed,9613,IT,3.98,False,True,False,False
-TXN013140,2023-11-01 14:31:56+00:00,CUST_42884,TARGET CORP,13.66,JPY,bitcoin,pending,7034,INDIA,0.41,False,True,False,False
-TXN013822,2023-03-28 01:57:00+00:00,CUST_65258,PAYPAL INC,-83.00,CAD,bank_transfer,reversed,3369,FR,2.49,False,True,False,False
-TXN014833,,CUST_79873,APPLE INC,46.16,,google_pay,completed,6796,,1.38,False,True,True,False
-TXN015703,,CUST_43387,Starbucks Coffee,27.12,JPY,apple_pay,unknown,6503,JAPAN,,False,True,False,True
-TXN015924,,CUST_86940,Starbucks,164.69,AUD,apple_pay,completed,,FR,4.94,False,True,False,False
-TXN016078,,CUST_50807,eBay,-206.43,cad,venmo,refund,,U.S.,6.19,False,True,False,False
-TXN000962,,CUST_79286,DoorDash,-224.46,JPY,unknown,refund,,CHINA,6.73,False,True,False,False
-TXN011566,,CUST_37561,BEST BUY,-356.36,cad,credit_card,refund,2508,India,10.69,False,True,False,False
-TXN015703,,CUST_60963,EBAY,5.34,,paypal,canceled,,BR,0.16,False,True,True,False
-TXN001245,,CUST_38034,CVS,791.87,eur,unknown,canceled,1155,MEXICO,23.76,False,True,False,False
-TXN017365,,CUST_67932,target,-269.99,cad,wire_transfer,refund,1430,españa,8.10,False,True,False,False
-TXN005477,,CUST_35492,PAYPAL INC,-491.64,,crypto,refund,2901,Australia,14.75,False,True,True,False
-TXN018048,,CUST_35272,Marriott,43.60,,paypal,cancelled,,China,1.31,False,True,True,False
-TXN006137,2024-12-07 06:38:05+00:00,CUST_99311,Delta Airlines,931.51,usd,debit_card,success,1216,Japan,27.95,False,True,False,False
-TXN018535,,CUST_71609,uber,129.58,USD,wire_transfer,failed,4038,England,3.89,False,True,False,False
-TXN011423,,CUST_65011,Amazon,100.70,,bitcoin,complete,4434,FRANCE,3.02,False,True,True,False
-TXN019982,,CUST_42876,Amazon.com,1.50,USD,debit_card,cancelled,5096,IT,0.04,False,True,False,False
-TXN019982,,CUST_69269,CVS Health   ,532.30,usd,credit_card,error,6645,UK,15.97,False,True,False,False
-TXN021334,,CUST_63945,Delta,8458.98,eur,debit_card,expired,8784,BRASIL,253.77,False,True,False,False
-TXN008269,,CUST_30974,Whole Foods Market,136.22,USD,unknown,pending,,England,4.09,False,True,False,False
-TXN021960,2023-09-04 08:40:30+00:00,CUST_52796,   adidas.com,5.42,USD,unknown,completed,,FRANCE,0.16,False,True,False,False
-TXN022156,2024-10-04 11:26:45+00:00,CUST_69731,Wal-Mart,40.44,usd,unknown,complete,,England,1.21,False,True,False,False
-TXN013822,,CUST_45205,THE HOME DEPOT,43.82,cad,apple_pay,declined,,United Kingdom,0.00,False,True,False,False
-TXN005401,,CUST_39639,Starbucks Coffee   ,-274.97,usd,google_pay,reversed,9186,Brazil,8.25,False,True,False,False
-TXN024409,,CUST_11502,CVS,144.61,,venmo,failed,,??,4.34,False,True,True,False
-TXN025509,,CUST_87810,walgreens,38.81,EUR,unknown,cancelled,,italia,0.00,False,True,False,False
-TXN021334,,CUST_67504,instacart,113.64,CAD,wire_transfer,unknown,7291,FR,,False,True,False,True
-TXN004472,,CUST_38268,Spotify,97.79,JPY,bitcoin,failure,9960,India,2.93,False,True,False,False
-TXN024409,,CUST_85062,NIKE,22.53,EUR,bitcoin,completed,3517,England,0.68,False,True,False,False
-TXN030160,2023-05-03 07:02:40+00:00,CUST_85673,Whole Foods Market,,EUR,apple_pay,failed,,CHINA,,False,False,False,False
-TXN021960,,CUST_88284,McDonald's,41.59,cad,paypal,processing,,France,1.25,False,True,False,False
-TXN002466,,CUST_54921,Amazon Inc.,4201.83,EUR,credit_card,pending,8920,can,126.05,False,True,False,False
-TXN033857,,CUST_39033,EBAY,24.68,GBP,cash_app,success,,U.S.,0.74,False,True,False,False
-TXN009191,,,McDonald's,-154.13,EUR,unknown,reversed,,españa,4.62,True,True,False,False
-TXN034174,,CUST_14665,ADIDAS,54.82,USD,unknown,pending,,GB,1.64,False,True,False,False
-TXN034266,2023-09-16 20:35:43+00:00,CUST_99012,DELTA AIR LINES   ,189.49,USD,ach,pending,9091,,5.68,False,True,False,False
-TXN034279,,CUST_13178,AIRBNB,27.76,JPY,unknown,declined,,,,False,True,False,False
-TXN015924,,CUST_36031,Costco,45.75,usd,paypal,declined,3024,INDIA,0.00,False,True,False,False
-TXN025509,2024-08-14 19:04:03+00:00,,SPOTIFY,113.78,cad,wire_transfer,completed,4249,Spain,3.41,True,True,False,False
-TXN037268,,CUST_54244,BestBuy,150.67,AUD,venmo,processing,,IT,4.52,False,True,False,False
-TXN018048,,CUST_22373,adidas.com,75.93,GBP,bank_transfer,timeout,,United States,2.28,False,True,False,False
-TXN000075,2024-02-22 15:15:33+00:00,CUST_59983,HomeDepot,35.01,JPY,credit_card,declined,9003,deutschland,1.05,False,True,False,False
-TXN030160,,CUST_63301,Airbnb,118.19,JPY,apple_pay,failed,8848,Spain,,False,True,False,False
-TXN013140,,CUST_48518,Walmart,2.48,,credit_card,canceled,8911,AUS,0.07,False,True,True,False
-TXN022156,,,cvs,472.35,,paypal,declined,,UK,14.17,True,True,True,False
-TXN000725,,,Uber Technologies,149.51,JPY,credit_card,unknown,4505,,,True,True,False,True
-TXN008168,,CUST_87863,???,34.18,usd,apple_pay,expired,9633,deutschland,1.03,False,True,False,False
-TXN034266,,CUST_90284,N/A   ,-209.56,CAD,unknown,refund,,deutschland,6.29,False,True,False,False
-TXN009986,2023-06-24 11:37:00+00:00,CUST_51344,Airbnb,4.49,GBP,wire_transfer,unknown,,IN,0.00,False,True,False,True
-TXN018535,,CUST_97584,Starbucks,35.28,USD,unknown,declined,,US,,False,True,False,False
-TXN016078,2023-04-30 19:58:37+00:00,CUST_18167,WALMART.COM,45.50,,credit_card,completed,9029,CA,1.36,False,True,True,False
-TXN037268,,CUST_14796,CVS Health,741.91,,paypal,success,,U.S.,22.26,False,True,True,False
-TXN034279,,CUST_61489,APPLE INC,28.02,JPY,crypto,pending,4176,Australia,0.84,False,True,False,False
-TXN011862,,CUST_23831,Starbucks,26.82,eur,debit_card,timeout,6675,us,0.80,False,True,False,False
-TXN012255,,CUST_44115,Nike,451.64,USD,paypal,success,,,13.55,False,True,False,False
-TXN017365,,CUST_99641,Whole Foods,159.38,cad,paypal,pending,,Brazil,4.78,False,True,False,False
-TXN012057,,CUST_36165,uber,5.56,cad,ach,declined,,CA,0.00,False,True,False,False
-TXN001350,,CUST_96687,airbnb.com,,AUD,unknown,failed,,us,,False,False,False,False
-TXN000171,,CUST_94048,BEST BUY,752.46,,crypto,pending,3124,AU,22.57,False,True,True,False
-TXN014833,,CUST_67703,adidas.com,6.30,AUD,google_pay,processing,6794,Italy,0.19,False,True,False,False
-TXN033857,,CUST_66664,DoorDash,-368.21,usd,paypal,refund,,IN,11.05,False,True,False,False
-TXN034174,,CUST_10087,Costco,,USD,unknown,expired,3720,BR,,False,False,False,False
-TXN008346,,CUST_16461,UNKNOWN MERCHANT,199.20,eur,debit_card,expired,7909,Japan,5.98,False,True,False,False
+transaction_id,timestamp,customer_id,merchant_name,amount,currency,payment_method,status,card_last4,billing_country,processing_fee,ip_address,email,phone
+TXN000075,09--Apr-2023 22:55:56,CUST_63526,SAMS CLUB,83.87,eur,Debit_Card,Pending,1582,Italy,2.52,61.114.84.132,Emmabrown@Hotmail.Com,+33-6-99-92-90-11
+TXN000092,19/02/2024 20:54:54,CUST_15773,,-20.23,EUR,bitcoin,reversed,1850,Brazil,0.61,30.89.223.172,mary.jones@protonmail.com,555-7813
+TXN000171,02/01/2024 23:42:55,CUST_71544,BEST BUY,   204.52,CAD,,ERROR,,,6.14,151.105.80.143,Jane_Williams@Hotmail.Com,555-7280
+TXN000725,2023-03-30 06:15:44,CUST_35045,CVS Pharmacy,90.81,cad,cash_app,unknown,,CN,2.72,243.217.157.212,EMMASMITH@AOL.COM,+1-555-1290
+TXN000962,13--Jun-2024 07:07:52,CUST_73935,BOOKING.COM,-82.94,cad,venmo,REFUND,,CA,2.49,92.90.43.65,mike.smith@yahoo.com,+33-6-77-65-53-49
+TXN001080,06--Oct-2023 02:36:47,CUST_11504,UNKNOWN MERCHANT,4127.38,GBP,paypal,Failed,,U.S.A.,0.0,2001:0db8:85a3::8a2e:0370:152f,emmajones@hotmail.com,
+TXN001245,16-11-2024 20:42:17,CUST_34199,Apple,6.41,usd,wire_transfer,PENDING,2922,Mexico,0.19,175.64.134.98,LINDA_JOHNSON@OUTLOOK.COM,+33-6-83-59-83-52
+TXN001350,13--Jun-2023 23:53:45,CUST_20281,cvs,-99.36,eur,cash_app,refund,,MX,2.98,135.112.88.143,sarah_johnson@hotmail.com,+49-555-9627
+TXN001351,2023/03/19 15:12:31,CUST_69734,McD,-152.85,EUR,CREDIT_CARD,reversed,5111,JP,4.59,27.68.207.202,john_johnson@icloud.com,+33-6-77-38-85-37
+TXN001440,23/04/2024 01:03:49,CUST_10951,UberEats,8647.48,JPY,Apple_Pay,canceled,6933,AU,259.42,152.247.123.255,MIKE.WILLIAMS@GMAIL.COM,+33-6-91-96-38-66
+TXN001597,07-30-2023 19:27:35,CUST_75631,UBER,28.18,AUD,,completed,,GB,0.85,2001:0db8:85a3::8a2e:0370:0898,,555-9982
+TXN001735,06-10-2023 07:53:30,CUST_34446,Best Buy,-10.81,cad,Apple_Pay,REFUND,2216,DE,0.32,11.6.7.230,david_smith@gmail.com,+49-555-2261
+TXN001597,18--Mar-2023 19:04:27,CUST_94447,UBER EATS,38.05,JPY,bitcoin,Cancelled,3749,England,1.14,252.184.37.156,Emma-Williams@Yahoo.Com,+1-555-8992
+TXN002138,2024-12-10 03:56:19,CUST_72387,CVS Health,29.22,,debit_card,expired,9807,China,0.88,145.82.215.180,sarahjohnson@email.com,+44-7700-620705
+TXN001351,01-07-2023 16:04:25,CUST_34339,MCDONALD'S,-434.18,,Debit_Card,Refund,8212,,13.03,79.12.185.163,jane_smith@mail.com,555.0243
+TXN002461,03-25-2024 03:03:53,CUST_61597,UberEats,40.63,USD,paypal,PENDING,,CANADA,1.22,216.210.58.92,mary_jones@hotmail.com,555.5482
+TXN002466,24/11/2023 15:17:09,CUST_80394,COSTCO,5133.93,EUR,unknown,canceled,5452,DE,154.02,209.20.174.103,Robertsmith@Yahoo.Com,
+TXN003576,04--Jan-2023 15:23:07,CUST_70695,Adidas,173.11,EUR,bank_transfer,completed,2485,Australia,5.19,81.252.217.131,david-smith@outlook.com,
+TXN003951,13/03/2024 16:29:48,CUST_87866,???,34.02,,Debit_Card,ERROR,2072,AU,1.02,53.250.151.201,emma.smith@protonmail.com,+33-6-87-99-58-17
+TXN001080,19-08-2024 11:50:22,CUST_77924,samsclub   ,-350.33,eur,PAYPAL,REFUND,2088,AUS,10.51,210.255.197.89,ROBERTJOHNSON@HOTMAIL.COM,+44-7700-579789
+TXN004417,23-01-2023 05:59:11,CUST_51884,walmart,108.57,GBP,ach,failed,4707,,,152.249.210.193,Lindajohnson@Outlook.Com,(555) 2710
+TXN004472,2024-06-09 09:03:46,CUST_78806,ADIDAS,27.03,eur,bank_transfer,expired,2489,Spain,0.81,216.247.80.193,janejones@mail.com,+15550674
+TXN001440,25--Apr-2023 05:26:42,CUST_93094,Delta Airlines,6013.1,cad,venmo,SUCCESS,,MX,180.39,149.237.132.57,,555.9663
+TXN002461,2024/11/18 05:17:26,CUST_81282,cvs,96.96,,CREDIT_CARD,Failed,1344,Japan,,2001:0db8:85a3::8a2e:0370:c344,emma-johnson@email.com,+49-555-9052
+TXN004839,05-05-2023 07:51:14,CUST_85854,Adidas,42.59,,Apple_Pay,expired,6643,,1.28,2001:0db8:85a3::8a2e:0370:3adf,michaeljones@email.com,
+TXN005401,17/05/2024 07:17:39,CUST_22239,Target Inc.,6.74,cad,PAYPAL,canceled,3772,United States,0.2,163.253.120.223,michael_jones@icloud.com,+49-555-4843
+TXN002138,2024-11-21 21:50:12,CUST_78185,United,193.1,JPY,cash_app,Pending,,Germany,5.79,97.160.162.107,emma_brown@aol.com,+33-6-30-79-77-59
+TXN005477,27-12-2024 00:35:59,CUST_33861,NIKE,,JPY,google_pay,reversed,9528,ES,,216.126.146.125,Sarahjohnson@Email.Com,+1-555-9048
+TXN005868,2024-02-14 00:54:27,CUST_99553,Nike,125.98,,credit_card,Complete,4839,United States,3.78,18.253.88.190,davidbrown@mail.com,(555) 9908
+TXN006137,11/02/2023 05:44:21,CUST_12571,THE HOME DEPOT,   4.39,AUD,cash_app,Declined,,India,0.13,80.165.135.193,Sarah.Brown@Aol.Com,+15550540
+TXN006315,17-05-2024 03:08:12,CUST_73765,STARBUCKS,28.35,,wire_transfer,Pending,8820,Brazil,0.85,99.83.198.3,david.smith@aol.com,+33-6-78-67-95-61
+TXN004417,22-12-2023 04:01:53,CUST_30045,Marriott,11.06,usd,unknown,canceled,,CHINA,0.33,199.146.100.111,david.johnson@aol.com,000-000-0000
+TXN007955,2023/08/05 07:59:04,CUST_18797,Wal-Mart,59.23,,wire_transfer,unknown,9831,ES,1.78,16.9.96.89,,
+TXN008168,08--Sep-2024 12:45:38,CUST_98306,ADIDAS,510.85,JPY,bitcoin,Pending,7022,,15.33,163.29.72.18,DAVID_JONES@OUTLOOK.COM,+1-555-4565
+TXN008269,2023/12/06 19:51:33,CUST_42035,BOOKING.COM,536.43,AUD,Debit_Card,canceled,5618,Japan,16.09,2001:0db8:85a3::8a2e:0370:8b7b,MICHAEL-JOHNSON@YAHOO.COM,+15550623
+TXN008346,28-02-2023 15:30:39,CUST_35037,HomeDepot,-393.65,,crypto,Refund,7986,us,11.81,161.247.133.245,jennifer_williams@hotmail.com,+15550878
+TXN007955,01/10/2024 11:09:54,CUST_88520,Nike.com,299.2,usd,ach,FAILURE,8398,Australia,8.98,234.189.232.145,Emmabrown@Icloud.Com,555.4630
+TXN003951,2024-01-27 13:17:41,CUST_11754,starbucks,-62.92,,CREDIT_CARD,refund,1958,CN,1.89,2001:0db8:85a3::8a2e:0370:6fdf,Jameswilliams@Gmail.Com,+44-7700-236481
+TXN009191,2024/03/04 00:15:42,CUST_29801,UBER,990.83,USD,credit_card,Complete,9859,Canada,29.72,68.215.138.195,james.johnson@outlook.com,+33-6-22-33-95-62
+TXN003576,01/04/2023 02:48:43,CUST_33983,Starbucks,169.59,GBP,debit_card,Cancelled,7518,,5.09,55.60.160.176,sarah_smith@gmail.com,+15550431
+TXN009986,2023-03-09 04:51:38,CUST_20018,netflix.com,165.78,usd,,Declined,,españa,4.97,158.8.65.131,LISA.BROWN@PROTONMAIL.COM,+49-555-0888
+TXN005868,05-18-2024 17:41:49,CUST_53773,uber,15.12,CAD,,pending,,,0.45,171.140.94.226,linda_johnson@outlook.com,
+TXN004839,2024-07-17 01:16:09,CUST_18559,netflix.com,3.41,CAD,PAYPAL,error,6926,CN,,2001:0db8:85a3::8a2e:0370:1383,,+49-555-3613
+TXN001735,2024/03/06 03:43:48,CUST_92150,Target Inc.,149.27,,PAYPAL,failed,5954,IT,0.0,53.131.146.134,William-Smith@Gmail.Com,555-1867
+TXN011423,2024-02-25 04:20:54,CUST_77898,uber,-65.46,AUD,crypto,REFUND,6091,US,1.96,2001:0db8:85a3::8a2e:0370:6f11,Sarahbrown@Outlook.Com,+1-555-0242
+TXN000092,2023-12-07 01:49:52,CUST_23596,NETFLIX,2.91,cad,cash_app,CANCELED,,UK,0.09,91.225.75.157,john-williams@outlook.com,555.3961
+TXN011566,2024-02-21 04:58:42,CUST_87930,doordash,37.36,eur,CREDIT_CARD,completed,3021,ES,1.12,2001:0db8:85a3::8a2e:0370:4f9e,James-Johnson@Outlook.Com,+15550696
+TXN011862,03--Sep-2024 02:42:41,CUST_58072,adidas.com,20.39,usd,,Cancelled,,US,0.61,213.36.117.11,Robertbrown@Yahoo.Com,+49-555-1139
+TXN012057,2023/01/06 08:30:04,CUST_52891,United Airlines,7.24,cad,Debit_Card,processing,1465,Mexico,0.22,2001:0db8:85a3::8a2e:0370:6f2f,mike_smith@email.com,555-3889
+TXN012255,06-25-2023 22:29:53,CUST_32203,UBER EATS,110.11,AUD,PAYPAL,,4573,Japan,0.0,44.67.219.211,william.smith@aol.com,
+TXN006315,07-09-2024 00:57:04,CUST_18103,Costco,-132.51,USD,Credit_Card,reversed,9613,IT,3.98,227.98.187.71,jane.johnson@hotmail.com,+1-555-0496
+TXN013140,01--Nov-2023 14:31:56,CUST_42884,TARGET CORP,13.66,JPY,bitcoin,Pending,7034,INDIA,0.41,43.216.17.81,lindajones@icloud.com,+1-555-6795
+TXN013822,28--Mar-2023 01:57:00,CUST_65258,PAYPAL INC,-83.0,CAD,bank_transfer,reversed,3369,FR,2.49,232.212.233.242,Mikejohnson@Yahoo.Com,000-000-0000
+TXN014833,23/10/2024 07:44:59,CUST_79873,APPLE INC,46.16,,google_pay,COMPLETED,6796,,1.38,204.239.127.116,JENNIFER.JOHNSON@YAHOO.COM,+49-555-1831
+TXN015703,06/10/2023 22:45:55,CUST_43387,Starbucks Coffee,27.12,JPY,Apple_Pay,,6503,JAPAN,,2001:0db8:85a3::8a2e:0370:f8c2,WILLIAMBROWN@OUTLOOK.COM,+15550880
+TXN015924,13-11-2023 21:01:14,CUST_86940,Starbucks,164.69,AUD,apple_pay,Completed,,FR,4.94,25.196.5.69,linda.brown@hotmail.com,
+TXN016078,2023-02-15 00:55:31,CUST_50807,eBay,-206.43,cad,venmo,refund,,U.S.,6.19,254.57.37.91,MARY_JONES@MAIL.COM,+1-555-1311
+TXN000962,07-07-2024 14:18:29,CUST_79286,DoorDash,-224.46,JPY,,Refund,,CHINA,6.73,119.171.105.81,mike.jones@email.com,(555) 0792
+TXN011566,17/05/2023 11:08:54,CUST_37561,BEST BUY,-356.36,cad,Credit_Card,refund,2508,India,10.69,13.143.127.191,Sarahsmith@Aol.Com,+15550270
+TXN015703,29/06/2023 12:17:19,CUST_60963,EBAY,5.34,,paypal,CANCELED,,BR,0.16,201.53.195.137,William-Smith@Mail.Com,+1-555-8947
+TXN001245,2023/01/17 20:08:25,CUST_38034,CVS,   791.87,eur,unknown,canceled,1155,MEXICO,23.76,148.213.199.194,DAVID.JOHNSON@PROTONMAIL.COM,+15550357
+TXN017365,08-25-2023 16:45:43,CUST_67932,target,-269.99,cad,wire_transfer,REFUND,1430,españa,8.1,19.117.34.216,SARAHJONES@AOL.COM,555.3911
+TXN005477,15-09-2023 01:56:19,CUST_35492,PAYPAL INC,-491.64,,crypto,Refund,2901,Australia,14.75,106.193.182.120,john.jones@protonmail.com,+44-7700-384619
+TXN018048,04-11-2023 23:42:30,CUST_35272,Marriott,43.6,,PayPal,Cancelled,,China,1.31,57.238.184.194,ROBERT-JOHNSON@OUTLOOK.COM,+1-555-2758
+TXN006137,07--Dec-2024 06:38:05,CUST_99311,Delta Airlines,931.51,usd,debit_card,success,1216,Japan,27.95,2001:0db8:85a3::8a2e:0370:920b,robert-jones@aol.com,(555) 5282
+TXN018535,02-08-2024 10:10:59,CUST_71609,uber,129.58,USD,wire_transfer,FAILED,4038,England,3.89,107.65.1.28,emma.johnson@aol.com,+33-6-38-63-91-78
+TXN011423,03-16-2024 23:40:20,CUST_65011,Amazon,100.7,,bitcoin,Complete,4434,FRANCE,3.02,218.39.159.140,james-johnson@email.com,
+TXN019982,03-01-2023 01:07:17,CUST_42876,Amazon.com,1.5,USD,debit_card,Cancelled,5096,IT,0.04,214.49.65.191,MICHAEL-JONES@OUTLOOK.COM,+15550262
+TXN019982,08-25-2024 01:16:48,CUST_69269,CVS Health   ,532.3,usd,credit_card,ERROR,6645,UK,15.97,231.243.195.2,Williamwilliams@Mail.Com,555.3343
+TXN021334,2024-07-04 15:15:03,CUST_63945,Delta,8458.98,eur,debit_card,expired,8784,BRASIL,253.77,96.174.239.186,mike-jones@protonmail.com,+15550110
+TXN008269,22/05/2023 09:38:02,CUST_30974,Whole Foods Market,136.22,USD,,PENDING,,England,4.09,21.58.137.77,,+15550290
+TXN021960,04--Sep-2023 08:40:30,CUST_52796,   adidas.com,5.42,USD,,Completed,,FRANCE,0.16,200.226.225.246,mary.smith@gmail.com,+15550671
+TXN022156,04--Oct-2024 11:26:45,CUST_69731,Wal-Mart,40.44,usd,,Complete,,England,1.21,15.75.189.236,james-jones@email.com,+33-6-21-83-31-77
+TXN013822,04-27-2023 14:28:52,CUST_45205,THE HOME DEPOT,43.82,cad,apple_pay,declined,,United Kingdom,0.0,232.10.4.122,Emma.Smith@Yahoo.Com,
+TXN005401,18/08/2023 21:09:27,CUST_39639,Starbucks Coffee   ,-274.97,usd,google_pay,reversed,9186,Brazil,8.25,118.161.236.15,sarah.jones@gmail.com,+1-555-5976
+TXN024409,23/10/2023 18:33:39,CUST_11502,CVS,144.61,,venmo,FAILED,,??,4.34,2001:0db8:85a3::8a2e:0370:574d,lisa_brown@protonmail.com,555.8944
+TXN025509,07-13-2024 22:50:29,CUST_87810,walgreens,38.81,EUR,,cancelled,,italia,0.0,90.246.72.186,sarah-brown@email.com,+44-7700-281669
+TXN021334,2024/10/26 02:28:31,CUST_67504,instacart,   113.64,CAD,wire_transfer,,7291,FR,,207.2.135.141,jenniferjohnson@gmail.com,555.3263
+TXN004472,03-03-2024 20:54:28,CUST_38268,Spotify,97.79,JPY,bitcoin,FAILURE,9960,India,2.93,202.61.255.205,Jennifer.Johnson@Mail.Com,555-3617
+TXN024409,20/12/2023 13:55:22,CUST_85062,NIKE,22.53,EUR,bitcoin,COMPLETED,3517,England,0.68,1.23.14.178,Lisa_Brown@Outlook.Com,555-1246
+TXN030160,03--May-2023 07:02:40,CUST_85673,Whole Foods Market,,EUR,apple_pay,FAILED,,CHINA,,100.11.6.83,Emma_Smith@Icloud.Com,
+TXN021960,25/03/2024 07:11:05,CUST_88284,McDonald's,41.59,cad,paypal,processing,,France,1.25,2001:0db8:85a3::8a2e:0370:a5f3,JOHN.SMITH@AOL.COM,555-5741
+TXN002466,20-10-2023 09:39:03,CUST_54921,Amazon Inc.,4201.83,EUR,Credit_Card,PENDING,8920,can,126.05,242.65.4.36,lisa.jones@gmail.com,+49-555-2540
+TXN033857,08-06-2023 16:49:05,CUST_39033,EBAY,24.68,GBP,cash_app,SUCCESS,,U.S.,0.74,2001:0db8:85a3::8a2e:0370:66ab,SARAH_SMITH@AOL.COM,(555) 2821
+TXN009191,2023/11/05 08:39:11,,McDonald's,   -154.13,EUR,,reversed,,españa,4.62,2001:0db8:85a3::8a2e:0370:65e1,JOHN_JOHNSON@PROTONMAIL.COM,+49-555-3087
+TXN034174,26-02-2024 02:37:21,CUST_14665,ADIDAS,54.82,USD,,Pending,,GB,1.64,173.127.4.97,john_smith@mail.com,+33-6-85-14-16-61
+TXN034266,16--Sep-2023 20:35:43,CUST_99012,DELTA AIR LINES   ,189.49,USD,ach,PENDING,9091,,5.68,87.239.219.145,Robert_Brown@Hotmail.Com,+1-555-3902
+TXN034279,30-05-2023 14:38:47,CUST_13178,AIRBNB,27.76,JPY,,declined,,,,211.57.124.57,WILLIAMWILLIAMS@GMAIL.COM,555.4040
+TXN015924,25/10/2024 21:21:43,CUST_36031,Costco,45.75,usd,PAYPAL,declined,3024,INDIA,0.0,113.222.74.81,john_williams@mail.com,
+TXN025509,14--Aug-2024 19:04:03,,SPOTIFY,113.78,cad,wire_transfer,completed,4249,Spain,3.41,2001:0db8:85a3::8a2e:0370:08af,michael.smith@protonmail.com,+33-6-66-55-43-41
+TXN037268,15-12-2023 11:56:59,CUST_54244,BestBuy,150.67,AUD,venmo,processing,,IT,4.52,35.149.196.80,Janejones@Email.Com,555-8612
+TXN018048,04-09-2024 07:57:03,CUST_22373,adidas.com,75.93,GBP,bank_transfer,timeout,,United States,2.28,46.236.243.241,william-jones@outlook.com,555.9229
+TXN000075,22--Feb-2024 15:15:33,CUST_59983,HomeDepot,35.01,JPY,CREDIT_CARD,Declined,9003,deutschland,1.05,119.79.85.70,Lisajohnson@Outlook.Com,+1-555-6146
+TXN030160,01-03-2024 22:18:37,CUST_63301,Airbnb,118.19,JPY,Apple_Pay,failed,8848,Spain,,2001:0db8:85a3::8a2e:0370:adff,Michael-Jones@Hotmail.Com,
+TXN013140,2024-03-09 07:42:06,CUST_48518,Walmart,2.48,,Credit_Card,CANCELED,8911,AUS,0.07,62.246.161.97,mike.smith@hotmail.com,000-000-0000
+TXN022156,22-12-2023 01:42:36,,cvs,472.35,,PayPal,Declined,,UK,14.17,215.235.252.132,robert-johnson@gmail.com,000-000-0000
+TXN000725,28-08-2024 23:18:51,,Uber Technologies,149.51,JPY,credit_card,,4505,,,134.224.64.139,JANEBROWN@OUTLOOK.COM,+44-7700-367462
+TXN008168,2023-08-25 07:09:48,CUST_87863,???,34.18,usd,Apple_Pay,expired,9633,deutschland,1.03,155.125.255.98,EMMA-WILLIAMS@OUTLOOK.COM,555.8763
+TXN034266,2024-06-12 02:40:59,CUST_90284,N/A   ,-209.56,CAD,,Refund,,deutschland,6.29,16.27.124.126,SARAHSMITH@EMAIL.COM,
+TXN009986,24--Jun-2023 11:37:00,CUST_51344,Airbnb,4.49,GBP,wire_transfer,,,IN,0.0,231.115.94.7,davidjones@aol.com,(555) 2475
+TXN018535,2024/12/04 21:24:21,CUST_97584,Starbucks,35.28,USD,,declined,,US,,110.107.182.176,JOHN_WILLIAMS@MAIL.COM,+15550412
+TXN016078,30--Apr-2023 19:58:37,CUST_18167,WALMART.COM,45.5,,credit_card,completed,9029,CA,1.36,2001:0db8:85a3::8a2e:0370:0aab,robert-jones@mail.com,+15550677
+TXN037268,2023/05/03 18:04:12,CUST_14796,CVS Health,741.91,,paypal,SUCCESS,,U.S.,22.26,109.217.160.207,mary_smith@gmail.com,(555) 9446
+TXN034279,12-03-2023 11:30:23,CUST_61489,APPLE INC,28.02,JPY,crypto,Pending,4176,Australia,0.84,145.43.147.76,jane-jones@email.com,555.1690
+TXN011862,2024-11-14 05:32:12,CUST_23831,Starbucks,26.82,eur,Debit_Card,timeout,6675,us,0.8,147.226.128.87,,+44-7700-122294
+TXN012255,2023/05/16 11:10:26,CUST_44115,Nike,451.64,USD,paypal,SUCCESS,,,13.55,162.164.1.29,mary.johnson@gmail.com,+33-6-74-66-61-24
+TXN017365,08/12/2023 16:22:01,CUST_99641,Whole Foods,159.38,cad,PayPal,PENDING,,Brazil,4.78,225.77.170.106,linda.smith@gmail.com,+15550734
+TXN012057,26/01/2023 19:26:24,CUST_36165,uber,5.56,cad,ach,declined,,CA,0.0,14.92.245.141,Lisa.Jones@Mail.Com,+49-555-0070
+TXN001350,07-11-2024 04:59:14,CUST_96687,airbnb.com,,AUD,,Failed,,us,,19.101.71.144,Lindasmith@Aol.Com,+15550375
+TXN000171,2023/05/19 10:36:07,CUST_94048,BEST BUY,752.46,,crypto,Pending,3124,AU,22.57,2001:0db8:85a3::8a2e:0370:a4d4,William-Smith@Protonmail.Com,+49-555-2561
+TXN014833,2024-12-19 03:25:11,CUST_67703,adidas.com,6.3,AUD,google_pay,processing,6794,Italy,0.19,78.77.65.208,mike-johnson@mail.com,555-5678
+TXN033857,07-06-2024 05:39:57,CUST_66664,DoorDash,-368.21,usd,paypal,REFUND,,IN,11.05,2001:0db8:85a3::8a2e:0370:6ee7,David.Williams@Hotmail.Com,+44-7700-612399
+TXN034174,2023-08-08 16:25:59,CUST_10087,Costco,,USD,unknown,expired,3720,BR,,51.87.201.130,Davidbrown@Gmail.Com,+33-6-47-25-21-81
+TXN008346,2024/05/28 03:09:07,CUST_16461,UNKNOWN MERCHANT,199.2,eur,debit_card,expired,7909,Japan,5.98,67.49.181.201,LINDAJOHNSON@PROTONMAIL.COM,+1-555-1735
