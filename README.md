@@ -19,36 +19,39 @@ End-to-end payment data pipeline — from raw ingestion through cleaning, MySQL 
 ## Project Structure
 
 ```
-payment_transactions_analytics/
+payment_transactions_analysis/
 │
 ├── data/
 │   ├── raw/
-│   │   └── payment_transactions_raw.csv        # 100-row source sample
+│   │   └── payment_transactions_raw.csv
+│   │
 │   └── analytics/
-│       ├── transactions_fact.parquet            # Cleaned staging dataset
-│       ├── transactions_bi.csv                  # BI export (49,943 rows)
-│       └── duplicate_transactions.csv           # 114 isolated duplicates
+│       ├── transactions_fact.parquet
+│       ├── transactions_bi.csv
+│       └── duplicate_transactions.csv
 │
 ├── documentation/
-│   ├── cleaning_decisions.md                    # Every transformation decision
-│   ├── data_dictionary.md                       # Column definitions and rules
-│   └── assumptions.md                           # Business assumptions applied
+│   ├── cleaning_decisions.md
+│   ├── data_dictionary.md
+│   └── assumptions.md
 │
-├── python/
-│   ├── data_transformation.py                   # Cleaning, normalisation, QA flags
-│   ├── export_func.py                           # Strict BI CSV contract enforcement
-│   ├── run_export.py                            # End-to-end export orchestration
-│   └── load_data.py                             # MySQL ingestion with QA checks
-│
-├── sql/
-│   ├── schema.sql                               # DDL, indexes, views (run once)
-│   └── analysis.sql                             # Analytical queries (run individually)
+├── scripts/
+│   ├── python/
+│   │   ├── data_transformation.py
+│   │   ├── export_func.py
+│   │   ├── run_export.py
+│   │   └── load_data.py
+│   │
+│   └── sql/
+│       ├── schema.sql
+│       └── analysis.sql
 │
 ├── powerbi-visualization/
-│   └── transactions_dashboard.pdf              # Executive summary export
+│   └── transactions_dashboard.pdf
 │
-├── .env.example                                 # Environment variable template
-├── requirements.txt                             # Pinned Python dependencies
+├── .env.example
+├── requirements.txt
+├── README.md
 └── .gitignore
 ```
 
